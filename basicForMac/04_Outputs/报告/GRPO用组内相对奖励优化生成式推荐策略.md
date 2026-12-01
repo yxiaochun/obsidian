@@ -1,6 +1,6 @@
 ---
 创建日期: 2026-11-18
-更新日期: 2026-11-18
+更新日期: 2026-11-30
 类型: 笔记
 标签:
   - 生成式推荐
@@ -8,7 +8,7 @@
 来源:
   - https://arxiv.org/html/2402.03300v3
   - https://arxiv.org/pdf/1707.06347
-状态: 待确认
+状态: 已确认
 证据强度: DeepSeekMath与PPO原论文支持机制；推荐奖励和采样设计为AI推演
 讲解日期: 2026-11-18
 ---
@@ -107,8 +107,12 @@ $\hat D_{i,t}$ 在原文中采用 $q-\log q-1$，$q=\pi_{\mathrm{ref}}(y_{i,t}\m
 - 旧策略与参考策略作用相同吗？不同，前者定义本轮采样分布，后者提供 KL 基准。
 - 没有组内奖励差异时还有奖励驱动的优势吗？没有，其他损失项仍可能存在。
 
+$$
+\mathcal L_{\mathrm{DPO}}=-\mathbb E\log\sigma\left[\beta\left(\log\frac{\pi_\theta(y^+\mid x)}{\pi_{\mathrm{ref}}(y^+\mid x)}-\log\frac{\pi_\theta(y^-\mid x)}{\pi_{\mathrm{ref}}(y^-\mid x)}\right)\right]
+$$
+
 ## 关联卡片
 
-- [[04_Outputs/报告/DPO通过参考模型概率比直接学习推荐偏好｜初稿]]：固定偏好对与周期性生成样本的区别。
+- [[04_Outputs/报告/DPO通过参考模型概率比直接学习推荐偏好]]：固定偏好对与周期性生成样本的区别。
 - [[02_Knowledge/概念卡片/DPO、GRPO、RSPO：从逐条偏好优化到列表级业务价值优化]]：已有更深入的局部裁剪算例及业务目标对比。
 - [[04_Outputs/报告/Recall与NDCG必须结合候选范围评估生成式推荐｜初稿]]：区分优化奖励与独立验证指标。

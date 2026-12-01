@@ -1,0 +1,28 @@
+{
+  "id": "conv-1796093519222-ltxqligee",
+  "providerId": "codex",
+  "title": "合并两篇 UGR 笔记，仅保留一篇",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796093519224,
+  "lastActivityAt": 1796093711551,
+  "sessionId": "01a22f84-262c-7d90-9ea0-f77fd83c28f1",
+  "selectedModel": "gpt-6.2-sol",
+  "providerState": {
+    "threadId": "01a22f84-262c-7d90-9ea0-f77fd83c28f1",
+    "nativeConversationContextEstablished": true,
+    "sessionFilePath": "/Users/yangxiaochun/.codex/sessions/2026/12/01/rollout-2026-12-01T10-51-59-01a22f84-262c-7d90-9ea0-f77fd83c28f1.jsonl",
+    "transcriptRootPath": "/Users/yangxiaochun/.codex/sessions",
+    "workspaceDependencyToolVersion": 1
+  },
+  "linkedContentPath": "02_Knowledge/模型与案例/UGR：反馈加权与排列偏好学习统一多业务混排并兼容GSP.md",
+  "usage": {
+    "inputTokens": 50606,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 49536,
+    "contextWindow": 475000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 50606,
+    "percentage": 11,
+    "model": "gpt-6.2-sol"
+  }
+}

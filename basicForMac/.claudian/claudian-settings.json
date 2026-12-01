@@ -499,7 +499,7 @@
       "reasoningSummary": "detailed",
       "environmentVariables": "",
       "environmentHash": "runtime-input:v1:bf73568e9029c8f356aaa7d829592c926f4e2470052ca434e50ee0e0fa48aa9a",
-      "catalogTimestamp": 1795075081344,
+      "catalogTimestamp": 1796008120321,
       "catalogFingerprint": "2:dd26ac14c0de16ff8ca4b89dde9eda5cf8eca05589ca70395108f668e9fa34f0",
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {}
