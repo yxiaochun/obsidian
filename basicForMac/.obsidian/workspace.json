@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "6a988f400c593505",
+        "id": "c80ad955893035eb",
         "type": "tabs",
         "children": [
           {
-            "id": "a9d5ce70c3137d05",
+            "id": "f303b1793ca038c3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04_Outputs/报告/多场景统一生成式推荐的架构对比｜初稿.md",
+                "file": "04_Outputs/报告/广告混排与生成式拍卖的机制路线对比｜初稿.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "多场景统一生成式推荐的架构对比｜初稿"
+              "title": "广告混排与生成式拍卖的机制路线对比｜初稿"
             }
           }
         ]
@@ -210,35 +210,34 @@
       "feishu-lark-cli-sync:同步到飞书": false
     }
   },
-  "active": "a9d5ce70c3137d05",
+  "active": "f303b1793ca038c3",
   "lastOpenFiles": [
-    "02_Knowledge/模型与案例/UGR：面向异构电商推荐的统一生成式排序.md",
-    "02_Knowledge/模型与案例/NAR4Rec：并行位置匹配与负反馈训练加速列表生成.md",
-    "04_Outputs/报告/策略指标涨跌并存时如何判断推全：长期价值评估框架｜初稿.md",
-    "04_Outputs/报告/广告混排与生成式拍卖的机制路线对比｜初稿.md",
-    "04_Outputs/报告/2026-11-06｜生成式混排走向统一列表策略与约束解码｜初稿.md",
-    "02_Knowledge/模型与案例/MIAA：用整页外部性联合决定广告胜出、位置与计费.md",
-    "02_Knowledge/模型与案例/UGR：反馈加权与排列偏好学习统一多业务混排并兼容GSP.md",
     "归档/UGR：面向异构电商推荐的统一生成式排序.md",
-    "03_Topics/选题池/混排技术演进路线：从影子价格到全链路生成式拍卖.md",
-    "04_Outputs/报告/DR用日志残差修正推荐收益预测｜初稿.md",
-    "04_Outputs/报告/MMR用已选商品抑制推荐列表冗余.md",
-    "04_Outputs/报告/MMR用已选商品抑制推荐列表冗余｜初稿.md",
-    "02_Knowledge/模型与案例/混排Re-Rank：影子出价把参与度约束转化为自然与广告流的统一排序货币.md",
-    "04_Outputs/报告/DPO通过参考模型概率比直接学习推荐偏好｜初稿.md",
-    "04_Outputs/报告/DPO通过参考模型概率比直接学习推荐偏好.md",
-    "04_Outputs/报告/GRPO用组内相对奖励优化生成式推荐策略｜初稿.md",
-    "04_Outputs/报告/GRPO用组内相对奖励优化生成式推荐策略.md",
+    "归档/NAR4Rec：并行位置匹配与负反馈训练加速列表生成.md",
     "归档/GRPO用组内相对奖励优化生成式推荐策略｜初稿 1.md",
-    "04_Outputs/报告/GRPO用组内相对奖励优化生成式推荐策略｜初稿 1.md",
-    "04_Outputs/报告/CUPED用实验前行为降低推荐实验的方差｜初稿.md",
-    "04_Outputs/报告/BERT4Rec通过掩码重建学习行为序列.md",
+    "04_Outputs/文章/2026-11-12｜算法面试复盘：AUC、优化器与多目标梯度隔离｜初稿.md",
+    "04_Outputs/报告/采样Softmax通过logQ校正训练候选分布.md",
     "04_Outputs/报告/约束BeamSearch用前缀树生成合法商品并保留搜索分数口径｜初稿.md",
-    "04_Outputs/报告/语义ID技术路线对比｜初稿.md",
-    "04_Outputs/报告/推理成本如何约束生成式推荐扩展.md",
     "04_Outputs/报告/推荐AB实验按随机化单位估计CTR的不确定性｜初稿.md",
     "04_Outputs/报告/全局时间切分让生成式推荐按请求时点做离线评估｜初稿.md",
+    "04_Outputs/报告/TIGER用残差量化语义ID实现生成式召回.md",
+    "04_Outputs/报告/SASRec用因果自注意力聚合行为并预测下一商品｜初稿.md",
+    "04_Outputs/报告/Recall与NDCG必须结合候选范围评估生成式推荐｜初稿.md",
+    "04_Outputs/报告/MMR用已选商品抑制推荐列表冗余.md",
+    "04_Outputs/报告/IPS用实际展示概率校正推荐日志｜初稿.md",
+    "04_Outputs/报告/GRPO用组内相对奖励优化生成式推荐策略.md",
+    "04_Outputs/报告/DR用日志残差修正推荐收益预测｜初稿.md",
+    "04_Outputs/报告/DPO通过参考模型概率比直接学习推荐偏好.md",
+    "04_Outputs/报告/CUPED用实验前行为降低推荐实验的方差｜初稿.md",
+    "04_Outputs/报告/BERT4Rec通过掩码重建学习行为序列.md",
+    "03_Topics/选题池/生成式排序方案对比.md",
+    "02_Knowledge/模型与案例/OneLatent：把多视角推理压进三个潜在标记以加速生成式召回.md",
+    "02_Knowledge/模型与案例/MIAA：用整页外部性联合决定广告胜出、位置与计费.md",
+    "02_Knowledge/模型与案例/DeGRe：离线束搜索蒸馏支持在线贪心重排.md",
     "01_Sources/论文报告/2018UCSD_SASRec.pdf",
+    "02_Knowledge/模型与案例/UGR：面向异构电商推荐的统一生成式排序.md",
+    "02_Knowledge/模型与案例/NAR4Rec：并行位置匹配与负反馈训练加速列表生成.md",
+    "04_Outputs/报告/多场景统一生成式推荐的架构对比｜初稿.md",
     "99_Attachments/图片/NAR4Rec：并行位置匹配与效用负反馈实现低延迟生成式重排｜模型结构图.png",
     "99_Attachments/图片/DHEN通过异构交互的分层集成扩展点击率预测能力｜模型结构图.png",
     "01_Sources/论文报告/ReferencesPDF/Non-autoregressive Generative Models for Reranking Recommendation.pdf",

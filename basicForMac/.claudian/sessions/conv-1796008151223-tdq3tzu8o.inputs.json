@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1796008151223-tdq3tzu8o",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796008151257-ikur2ep",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1796008151213-lpbt7r2",
+      "timestamp": 1796008151213,
+      "rawDisplayText": "笔记中的例子结合DR的计算公式再详细解释一下指标怎么算的",
+      "canonicalText": "笔记中的例子结合DR的计算公式再详细解释一下指标怎么算的",
+      "context": {
+        "linkedContent": {
+          "path": "04_Outputs/报告/DR用日志残差修正推荐收益预测｜初稿.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "3ea6ef5d298d3b994117aa7cb3e85e877be47b7dcc3beb820e08c502bb38ace1",
+      "providerUserMessageId": "01a22a6d-995c-7ff1-9d9e-3dbffc090ea7",
+      "providerAssistantMessageId": "msg_0d32213bce3e4c76016b0ce8f3983487d2a7024ce101c154ec"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796008942584-jlx4lo2",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1796008942576-opfo6a7",
+      "timestamp": 1796008942576,
+      "rawDisplayText": "更新到笔记中，可以折叠起来",
+      "canonicalText": "更新到笔记中，可以折叠起来",
+      "images": [],
+      "contentDigest": "1ff876413e8bd31ff1bd4b9034f3b1b1f4e92cce8838f6607a1f982250f8f53a",
+      "providerUserMessageId": "01a22a79-9d4e-7b93-972e-0ee6e31b2fa4",
+      "providerAssistantMessageId": "msg_0d32213bce3e4c76016b0cec3f232487d280a6404af643cdf4"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796022092744-fnkyy6w",
+      "userTurnOrdinal": 3,
+      "state": "accepted",
+      "localMessageId": "msg-1796022092739-po19erg",
+      "timestamp": 1796022092739,
+      "rawDisplayText": "DR的使用场景是啥，和DM、IPS和区别和联系是啥",
+      "canonicalText": "DR的使用场景是啥，和DM、IPS和区别和联系是啥",
+      "context": {
+        "editorSelection": {
+          "notePath": "04_Outputs/报告/DR用日志残差修正推荐收益预测｜初稿.md",
+          "mode": "selection",
+          "selectedText": "DM、IPS",
+          "lineCount": 1,
+          "startLine": 47
+        }
+      },
+      "images": [],
+      "contentDigest": "b6621e76689f076ea704023123fd6d7e9f88ecc2684e7aa455d0a155a4025353",
+      "providerUserMessageId": "01a22b42-4534-7ac1-a135-acd5b5e03d4e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796022508938-k16c9xx",
+      "userTurnOrdinal": 4,
+      "state": "accepted",
+      "localMessageId": "msg-1796022508933-ti61z78",
+      "timestamp": 1796022508933,
+      "rawDisplayText": "DR的使用场景是啥，和DM、IPS和区别和联系是啥",
+      "canonicalText": "DR的使用场景是啥，和DM、IPS和区别和联系是啥",
+      "context": {
+        "editorSelection": {
+          "notePath": "04_Outputs/报告/DR用日志残差修正推荐收益预测｜初稿.md",
+          "mode": "selection",
+          "selectedText": "DM、IPS",
+          "lineCount": 1,
+          "startLine": 47
+        }
+      },
+      "images": [],
+      "contentDigest": "b6621e76689f076ea704023123fd6d7e9f88ecc2684e7aa455d0a155a4025353",
+      "providerUserMessageId": "01a22b48-9ecd-7d80-aa0b-f48ae85e8ef3",
+      "providerAssistantMessageId": "msg_0d32213bce3e4c76016b0d2104558087d2a0ad2d582a855a99"
+    }
+  ]
+}

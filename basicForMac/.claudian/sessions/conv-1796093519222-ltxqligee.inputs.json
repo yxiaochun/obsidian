@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1796093519222-ltxqligee",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796093519239-io2c20q",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1796093519218-6khmuma",
+      "timestamp": 1796093519218,
+      "rawDisplayText": "UGR的笔记有两篇，合并一下吧，只保留一篇就可以",
+      "canonicalText": "UGR的笔记有两篇，合并一下吧，只保留一篇就可以",
+      "context": {
+        "linkedContent": {
+          "path": "02_Knowledge/模型与案例/UGR：反馈加权与排列偏好学习统一多业务混排并兼容GSP.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "d12c3a5dedd2b588f321f74d1603169f9299936553e250f0c55cf32c4fc10ebb",
+      "providerUserMessageId": "01a22f84-34bc-7901-a6a0-b00761f82d3c",
+      "providerAssistantMessageId": "msg_0ba2c9546a311bf3016b0e367430bc87d2b71de0a3b170f191"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796093610970-y3y43ou",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1796093610967-v90j3rd",
+      "timestamp": 1796093610967,
+      "rawDisplayText": "确认",
+      "canonicalText": "确认",
+      "images": [],
+      "contentDigest": "8af99e464838085a7c5c92af577d927b6fe5ef136938be3355eb37e472de0733",
+      "providerUserMessageId": "01a22f85-8d05-7fa2-84d9-1571eacf7acf",
+      "providerAssistantMessageId": "msg_0ba2c9546a311bf3016b0e370a72e887d292e7cb9948185c6e"
+    }
+  ]
+}

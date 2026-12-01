@@ -1,6 +1,6 @@
 ---
 创建日期: 2026-11-06
-更新日期: 2026-11-07
+更新日期: 2026-12-01
 类型: 笔记
 标签:
   - 生成式推荐
@@ -9,6 +9,7 @@
   - "[[2026Alibaba_UGR.pdf]]"
   - https://arxiv.org/abs/2610.39426
   - https://arxiv.org/html/2610.39426v1
+  - https://km.sankuai.com/collabpage/2795115891
 状态: AI全文精读笔记，待用户核对
 ---
 
@@ -45,9 +46,15 @@ UGR 把自然、广告及其他业务候选放进同一个自回归生成器，�
 
 ### 1. Request Context Encoder：用户与行为压成请求 token
 
-输入用户属性、请求上下文及多时间尺度历史行为。类别特征做 embedding，数值变换投影，历史按记录顺序组织。masked self-attention 后用可学习 token-axis projection 压成一个请求上下文 token $H_x$。
+输入用户属性、请求上下文及多时间尺度历史行为。类别特征做 embedding，数值特征做变换与投影，历史按记录顺序展开成 item token，不复用当前候选的表示（原文式 2）：
 
-动机是将用户信息集中，避免每个搜索分支重复编码。附录 A.1 为单层请求 encoder；不能将这里的压缩理解成没有损失的用户历史表示。
+$$
+H_x=\operatorname{Encoder}_{\theta}(X_{\mathrm{user}},X_{\mathrm{context}},X_{\mathrm{history}}).
+$$
+
+附录 A.1 的配置是 1 层、8 头、256 维。Masked self-attention 与逐位置 FFN 均使用 pre-norm（子层前 RMSNorm、子层后残差相加），最后沿 token 轴用可学习投影压成单个请求 token $H_x\in\mathbb R^{1\times256}$。这是信息压缩，不是无损地保留全部历史。
+
+**两路编码是并行的：$H_x$ 不依赖候选编码 $H_C$。** 二者各自每请求只计算一次，在各搜索路径间共享，直到解码器才会合。
 
 > [!info]- 术语展开：可学习 token-axis projection 如何压缩 token
 > **含义：沿 token 数量这一维做可训练的压缩，把多个编码后的 token 合成一个请求表示。** 论文 §4.1.1 和附录 A.1 明确说明压成单个 request context token，但未披露该投影层的完整参数形状和代码。以下线性投影是帮助理解的示意实现，不是对原论文实现的确认。
@@ -86,9 +93,9 @@ UGR 把自然、广告及其他业务候选放进同一个自回归生成器，�
 
 ### 2. Heterogeneous Candidate Encoding：低秩建模千级候选交互
 
-输入物品身份、内容、业务类型及候选侧预估排序信号，映射到共同空间；生成器排除 eCPM 和其他拍卖派生特征。候选 embedding MLP 为 $512\rightarrow256$。
+输入物品身份、内容、业务类型及候选侧预估排序信号，映射到共同空间；生成器排除 eCPM 和其他拍卖派生特征。候选 embedding MLP 为 $512\rightarrow256$。每个候选的输入表示为 $e_i=\mathrm{Candidate\_Embed}_{\theta}(f_i,\tau_i)$，其中 $f_i$ 是候选特征，$\tau_i$ 是业务类型属性（原文式 3）。
 
-候选集 $E\in\mathbb R^{M\times D}$ 经 RMSNorm，再沿候选轴压缩 K/V：
+堆叠得到 $E\in\mathbb R^{M\times D}$，先计算 $H=\operatorname{RMSNorm}(E)$，再沿候选轴压缩 K/V：
 
 $$
 Q=HW_Q,\quad \bar K=P_K(HW_K),\quad \bar V=P_V(HW_V),
@@ -97,11 +104,17 @@ $$
 A=\operatorname{softmax}(Q\bar K^T/\sqrt d)\bar V.
 $$
 
-$P_K,P_V\in\mathbb R^{r\times M}$，配置 $r=8$。残差和 FFN 得到完整候选表示 $H_C$。**分析推断**：注意力主矩阵从 $M\times M$ 降为 $M\times r$，但后续仍须给全部合法候选打分，并非全流程与候选规模无关。论文未给候选重排不变性证明；可学习候选轴投影如何依赖上游顺序，值得单独验证。
+$P_K,P_V\in\mathbb R^{r\times M}$，配置 $r=8$。注意力输出 $A$ 还要经过两次残差相加，才得到候选表示（原文式 5）：
+
+$$
+E'=E+A,\qquad H_C=E'+\operatorname{FFN}\!\left(\operatorname{RMSNorm}(E')\right).
+$$
+
+**分析推断**：注意力主矩阵从 $M\times M$ 降为 $M\times r$，注意力计算量从 $O(M^2d)$ 降为 $O(Mrd)$；后续仍须给全部合法候选打分，并非全流程与候选规模无关。论文未给候选重排不变性证明；可学习候选轴投影如何依赖上游顺序，值得单独验证。
 
 ### 3. Autoregressive Decoder：前缀条件评分而非生成语义 ID
 
-最近 session token 初始化 decoder，依次追加已选候选的上下文化表示。causal self-attention 处理当前序列，cross-attention 读取 $H_x$。每位置投影得到 $u_t$，对 $h_i$ 做带可学习尺度的余弦评分：
+最近 session token 初始化 decoder。每选中一项，就把它在 $H_C$ 中的上下文化表示 $h_y$ 追加到序列，由 causal self-attention 读取；cross-attention 则用 $H_x$ 作 K/V。经 FFN 得到当前解码状态 $d_t$，位置投影 $u_t=\operatorname{Proj}_{\theta,t}(d_t)$，再与 $H_C$ 中各合法候选的 $h_i$ 做带可学习尺度的余弦评分：
 
 $$
 z_{\theta,t}(i)=s_t\frac{u_t^Th_i}{\|u_t\|_2\|h_i\|_2}.
@@ -165,7 +178,7 @@ $$
 L=L_{NTP}+\lambda_{WSFT}L_{WSFT}+\lambda_{PermPO}L_{PermPO}.
 $$
 
-配置 $\lambda_{WSFT}=1$，$\lambda_{PermPO}=15$。使用 AdagradDecayV2，batch 128，学习率前 $10^6$ 步从 0.001 线性升至 0.01，之后固定。表示维度 256，encoder/decoder 八头，LeakyReLU 与 RMSNorm（§5.1.4、附录 A）。论文形式定义所有严格排列对，但未单独披露实际成对构造的采样/枚举与算力成本。
+配置 $\lambda_{WSFT}=1$，$\lambda_{PermPO}=15$。使用 AdagradDecayV2，batch 128，学习率前 $10^6$ 步从 0.001 线性升至 0.01，之后固定。表示维度 256，encoder/decoder 八头，LeakyReLU 与 RMSNorm（§5.1.4、附录 A）。$\lambda_{\mathrm{PermPO}}$ 的系数是 $\lambda_{\mathrm{WSFT}}$ 的 15 倍，不等于实际梯度贡献正好相差 15 倍。论文形式定义所有严格排列对；$L=4$ 时至多有 $4!=24$ 种排列，更长列表若枚举会遇到阶乘增长。论文未单独披露实际采用采样还是枚举及其算力成本。
 
 ## 在线：当前广告价值、检索与 GSP 边界
 
@@ -181,7 +194,7 @@ $$
 b^*_{i,t}=\frac{S^*_{-i,t}-z_{\theta,t}(i)}{\alpha q_i},\qquad q_i>0.
 $$
 
-这个式子的条件是**固定前缀**；它不能自动证明跨前缀搜索、路径截断及下游 evaluator 后的完整机制单调，也不能证明 DSIC。原文没有展开保留价、负临界值截断等支付工程细节，不应据此自行补全机制。
+这个式子的条件是**固定前缀、其他候选分数不随该出价变化**；同一广告主的多候选若随同一出价联动，需另行建模。它不能自动证明跨前缀搜索、路径截断及下游 evaluator 后的完整机制单调，也不能证明 DSIC。原文没有展开 $\alpha$ 的具体取值、保留价、负临界值截断等支付工程细节，不应据此自行补全机制。
 
 Multi-value Sequence Retrieval 以累计 integrated score 做路径搜索：
 
@@ -192,6 +205,11 @@ $$
 每步所有保留前缀扩展全部合法项，全局保留前 4 条路径；4 步得到至多 4 条各含 4 个不同物品的列表。屏蔽 padding 与已选项；其他广告约束沿用现有系统，未完整展开。它按累计原始综合分检索，**不是按序列 log-probability 排序**。原有 downstream evaluator 从这些候选列表中选最终曝光。
 
 请求编码与候选编码共用，但附录 A.3 明确 decoder 每步重算当前前缀，不应误写为已使用 KV cache。
+
+### 线上是否移除广告塔：论文方案与内部质疑
+
+- **论文方案**：上线移除广告塔，生成器推荐分加当前广告价值；上面的临界出价推导以这个在线打分式为前提。
+- **内部解读（未验证）**：[原学城解读](https://km.sankuai.com/collabpage/2795115891) 的作者怀疑实际线上可能仍保留广告塔，且计费未改动。这是对实现的质疑，不是已知事实。若线上仍加了塔的输出，即使该输出对当前出价固定，也要用实际打分重新计算临界值；若塔还使用随当前出价变化的输入，需重新检验单调性。仅凭相关系数不能判定是否重复计入广告效应，Ad PVR 的下降也不能解释为广告转化下降。
 
 ## 实验条件与数据
 
@@ -271,6 +289,8 @@ Scenario 1 同数据条件；离线无流量比例。保留指标与绝对值，
 
 §5.7、附录 C.3：维度测试 64、128、256、512、1024。IPV NDCG/MAP 随容量改善；CVR NDCG/MAP 在 512 达峰、1024 略降，CVR AUC 则继续提高。主配置 256 平衡效果与服务成本。这是维度 sweep，不是参数、数据和计算量共同拟合的普适 scaling law。
 
+关于低秩注意力，未见 rank=8 对同条件 full attention 的对照，不能用候选截断实验替代这项验证。候选轴投影如何依赖上游顺序也是独立问题。
+
 作者没有独立 limitations/future work 节；结论重申工业可用性。全文未披露具体硬件、参数量、训练耗时、KV cache、公开数据/代码获取入口，也未报告整条机制的激励相容测试。这里将缺失项保留为证据边界，不补写作者未声称的结果。
 
 ## 与本库路线对照
@@ -289,6 +309,10 @@ Scenario 1 同数据条件；离线无流量比例。保留指标与绝对值，
 - [[CGA：自回归生成式拍卖捕捉排列级外部性并解耦分配与支付]]：CGA 学习支付，UGR 保留原有计费，两者机制目标不同。
 - [[NGA：非自回归生成式拍卖用全局外部性兼顾效果与推理效率]]：可对照生成方式、全局候选交互与在线选优成本。
 - [[MIRT：用maximal-in-range结构换取精确DSIC的whole-feed生成式拍卖]]：精确策略真实性与“兼容现有 GSP”是不同证据层次。
+- [[GenRank：大规模生成式排序的工业验证]]：对照如何用实验拆分架构与训练范式的收益。
+- [[UniROM：广告排序的端到端统一生成架构]]：对照拍卖约束训练、支付网络与保留现有 GSP 两种机制路线。
+- [[EGA-V2：把召回排序创意分配计费统一进单个生成模型的全链路广告框架]]：对照全链路统一和只统一异构列表生成的范围。
+- [[全站推广为什么排序计费分离仍需激励兼容]]：将 UGR 的固定前缀临界出价与全站推广混竞中排序计费分离的机制要求对照。
 
 ## 本次研究推断与可验证问题
 
