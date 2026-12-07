@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1796630981535-5x6cl46dt",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796630981572-4b99weg",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1796630981522-3u38whe",
+      "timestamp": 1796630981522,
+      "rawDisplayText": "你好",
+      "canonicalText": "你好",
+      "context": {
+        "linkedContent": {
+          "path": "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "815b1925f3db319cfc8ef8cad8a91b3f8b512f630d8f82635cb105e93e666c2a",
+      "providerUserMessageId": "01a24f8d-3ae1-7720-89ce-06ee2d2cbb54",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b1669cd05ec87d0a94d6e72113455a6"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796631105179-mydxrcg",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1796631105176-rrdxgzc",
+      "timestamp": 1796631105176,
+      "rawDisplayText": "首先我想再确认一下这个方案的整体流程是怎样的",
+      "canonicalText": "首先我想再确认一下这个方案的整体流程是怎样的",
+      "images": [],
+      "contentDigest": "8bdec2832c99e0284452231bf67e7508703f27e97d4e54cb4e1f793490e6d720",
+      "providerUserMessageId": "01a24f8f-0fe2-74c3-88b1-be17b33da5bf",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b166a7f4e9087d09d1bc01c59f4b2ab"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796631705857-s9d0u13",
+      "userTurnOrdinal": 3,
+      "state": "accepted",
+      "localMessageId": "msg-1796631705850-2b6omge",
+      "timestamp": 1796631705850,
+      "rawDisplayText": "先看在线，我理解并行生成多页，是类似beam search的方式吗",
+      "canonicalText": "先看在线，我理解并行生成多页，是类似beam search的方式吗",
+      "images": [],
+      "contentDigest": "7c43ae093300300b86269d75aa6b5e1c131e493a747f6a13f22971c4c84db4b8",
+      "providerUserMessageId": "01a24f98-3a28-70a0-b097-f90d76bd78d2",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b166ca3335c87d0b16580c0a4eb2ad2"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796631814055-ifw49hm",
+      "userTurnOrdinal": 4,
+      "state": "accepted",
+      "localMessageId": "msg-1796631814051-ayh5954",
+      "timestamp": 1796631814051,
+      "rawDisplayText": "这里为什么不用beam search。论文中有提到吗",
+      "canonicalText": "这里为什么不用beam search。论文中有提到吗",
+      "images": [],
+      "contentDigest": "712c995f89ecc5bb97cce78b34786a2d205d05b36af8ccc81daf263597fa0f1f",
+      "providerUserMessageId": "01a24f99-e0cc-7e22-8277-33a400d702ff",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b166d28300c87d0ae2d235e56b2c74a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796632260543-ykqslsy",
+      "userTurnOrdinal": 5,
+      "state": "accepted",
+      "localMessageId": "msg-1796632260538-euq9xh8",
+      "timestamp": 1796632260538,
+      "rawDisplayText": "现在再看离线怎么做的。我理解RM就是我们常见的G-E架构下的评估器？",
+      "canonicalText": "现在再看离线怎么做的。我理解RM就是我们常见的G-E架构下的评估器？",
+      "images": [],
+      "contentDigest": "b3ea47dfe6669d8f40df34d29c11157827faec0ffb84330f89beb3ab60a9cf36",
+      "providerUserMessageId": "01a24fa0-b0ec-7bf1-af1b-2bbfd501cfdc",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b166ed1975087d0854e6d2e2d9539ee"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796632666439-ukzfoqq",
+      "userTurnOrdinal": 6,
+      "state": "accepted",
+      "localMessageId": "msg-1796632666434-jh7tt4u",
+      "timestamp": 1796632666434,
+      "rawDisplayText": "RM模型结构是怎样的，训练的时候，使用了哪些loss，详细说一下这些loss分别是怎么设计的。",
+      "canonicalText": "RM模型结构是怎样的，训练的时候，使用了哪些loss，详细说一下这些loss分别是怎么设计的。",
+      "images": [],
+      "contentDigest": "04e15d32e42ad629a014bc7522ecb548694387c5c2d70dcedf59b0d6b92bb785",
+      "providerUserMessageId": "01a24fa6-e272-7530-be31-e8599c5a4049",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b167085028c87d0aa62e69d6c9743ac"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796638060749-f4l3uoq",
+      "userTurnOrdinal": 7,
+      "state": "accepted",
+      "localMessageId": "msg-1796638060743-nvxqnkp",
+      "timestamp": 1796638060743,
+      "rawDisplayText": "能举例说明一下这三个loss分别怎么计算的吗，为什么要设计这三种Loss，直观上感觉三个loss比较类似，都是使用的曝光，点击和转化反馈。",
+      "canonicalText": "能举例说明一下这三个loss分别怎么计算的吗，为什么要设计这三种Loss，直观上感觉三个loss比较类似，都是使用的曝光，点击和转化反馈。",
+      "images": [],
+      "contentDigest": "9a468fcd4ac7c40021f3b207f02c67b25e45b4c6449a4c1dc2d0663af4537d11",
+      "providerUserMessageId": "01a24ff9-3296-7f33-9339-0e95b79310f9",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b16858e311c87d0a5885284b5d931f1"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "conv-1796630981535-5x6cl46dt",
+  "providerId": "codex",
+  "title": "打招呼",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796630981547,
+  "lastActivityAt": 1796638119324,
+  "sessionId": "01a24f8d-2ca7-7181-9be3-8536284d840c",
+  "selectedModel": "gpt-6.2-sol",
+  "providerState": {
+    "threadId": "01a24f8d-2ca7-7181-9be3-8536284d840c",
+    "nativeConversationContextEstablished": true,
+    "sessionFilePath": "/Users/yangxiaochun/.codex/sessions/2026/12/07/rollout-2026-12-07T16-09-41-01a24f8d-2ca7-7181-9be3-8536284d840c.jsonl",
+    "transcriptRootPath": "/Users/yangxiaochun/.codex/sessions",
+    "workspaceDependencyToolVersion": 1
+  },
+  "linkedContentPath": "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
+  "usage": {
+    "inputTokens": 85680,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 85376,
+    "contextWindow": 475000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 85680,
+    "percentage": 18,
+    "model": "gpt-6.2-sol"
+  }
+}

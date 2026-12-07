@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c80ad955893035eb",
+        "id": "952f0dc90e91265d",
         "type": "tabs",
         "children": [
           {
-            "id": "f303b1793ca038c3",
+            "id": "f3103f84c97db6d6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04_Outputs/报告/广告混排与生成式拍卖的机制路线对比｜初稿.md",
-                "mode": "source",
+                "file": "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "广告混排与生成式拍卖的机制路线对比｜初稿"
+              "title": "OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 354.01171875
+    "width": 354.01171875,
+    "collapsed": true
   },
   "right": {
     "id": "1328e4c3698c51f6",
@@ -178,7 +179,7 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1793586849867-8gejdpw",
-                      "conversationId": "conv-1796093519222-ltxqligee"
+                      "conversationId": "conv-1796630981535-5x6cl46dt"
                     }
                   ],
                   "activeTabId": "tab-1793586849867-8gejdpw"
@@ -193,7 +194,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 534.625
+    "width": 723.15625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -210,8 +211,18 @@
       "feishu-lark-cli-sync:同步到飞书": false
     }
   },
-  "active": "f303b1793ca038c3",
+  "active": "f3103f84c97db6d6",
   "lastOpenFiles": [
+    "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
+    "归档/onetrans_gsr.md",
+    "02_Knowledge/模型与案例/onetrans_gsr.md",
+    "file:/Users/yangxiaochun/Downloads/8.md",
+    "04_Outputs/报告/ListMLE用剩余候选的逐步选择学习商品排序.md",
+    "04_Outputs/报告/ListMLE用剩余候选的逐步选择学习商品排序｜初稿.md",
+    "02_Knowledge/概念卡片/grpo_gdpo_hero_gmr_po.md",
+    "04_Outputs/报告/广告混排与生成式拍卖的机制路线对比｜初稿.md",
+    "04_Outputs/报告/列表兴趣校准用KL散度衡量推荐比例偏差｜初稿.md",
+    "04_Outputs/报告/HSTU把商品与动作序列转成召回和排序预测｜初稿.md",
     "归档/UGR：面向异构电商推荐的统一生成式排序.md",
     "归档/NAR4Rec：并行位置匹配与负反馈训练加速列表生成.md",
     "归档/GRPO用组内相对奖励优化生成式推荐策略｜初稿 1.md",
@@ -228,16 +239,7 @@
     "04_Outputs/报告/GRPO用组内相对奖励优化生成式推荐策略.md",
     "04_Outputs/报告/DR用日志残差修正推荐收益预测｜初稿.md",
     "04_Outputs/报告/DPO通过参考模型概率比直接学习推荐偏好.md",
-    "04_Outputs/报告/CUPED用实验前行为降低推荐实验的方差｜初稿.md",
-    "04_Outputs/报告/BERT4Rec通过掩码重建学习行为序列.md",
-    "03_Topics/选题池/生成式排序方案对比.md",
-    "02_Knowledge/模型与案例/OneLatent：把多视角推理压进三个潜在标记以加速生成式召回.md",
-    "02_Knowledge/模型与案例/MIAA：用整页外部性联合决定广告胜出、位置与计费.md",
-    "02_Knowledge/模型与案例/DeGRe：离线束搜索蒸馏支持在线贪心重排.md",
     "01_Sources/论文报告/2018UCSD_SASRec.pdf",
-    "02_Knowledge/模型与案例/UGR：面向异构电商推荐的统一生成式排序.md",
-    "02_Knowledge/模型与案例/NAR4Rec：并行位置匹配与负反馈训练加速列表生成.md",
-    "04_Outputs/报告/多场景统一生成式推荐的架构对比｜初稿.md",
     "99_Attachments/图片/NAR4Rec：并行位置匹配与效用负反馈实现低延迟生成式重排｜模型结构图.png",
     "99_Attachments/图片/DHEN通过异构交互的分层集成扩展点击率预测能力｜模型结构图.png",
     "01_Sources/论文报告/ReferencesPDF/Non-autoregressive Generative Models for Reranking Recommendation.pdf",
