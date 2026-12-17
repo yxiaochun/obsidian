@@ -6,7 +6,7 @@
   "createdAt": 1793586889348,
   "lastActivityAt": 1795057399766,
   "sessionId": "01a1f1c2-1d14-7fe3-bd8c-598be30c0fe8",
-  "selectedModel": "gpt-6.2-sol",
+  "selectedModel": "gpt-6.3-astra",
   "providerState": {
     "threadId": "01a1f1c2-1d14-7fe3-bd8c-598be30c0fe8",
     "nativeConversationContextEstablished": true,

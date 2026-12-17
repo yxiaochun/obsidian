@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 354.01171875,
-    "collapsed": true
+    "width": 354.01171875
   },
   "right": {
     "id": "1328e4c3698c51f6",
@@ -194,7 +193,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 723.15625
+    "width": 798.62890625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -213,6 +212,18 @@
   },
   "active": "f3103f84c97db6d6",
   "lastOpenFiles": [
+    "04_Outputs/报告/交错实验用同页点击比较两套推荐排序｜初稿.md",
+    "04_Outputs/报告/排序蒸馏用老师的软标签训练生成式重排.md",
+    "04_Outputs/报告/排序蒸馏用老师的软标签训练生成式重排｜初稿.md",
+    "04_Outputs/报告/位置检查模型用点击日志区分相关性与位置倾向.md",
+    "04_Outputs/报告/位置检查模型用点击日志区分相关性与位置倾向｜初稿.md",
+    "04_Outputs/报告/RRF用名次融合生成式与向量召回.md",
+    "04_Outputs/报告/RRF用名次融合生成式与向量召回｜初稿.md",
+    "04_Outputs/报告/TeacherForcing训练与语义ID解码使用不同前缀｜初稿.md",
+    "04_Outputs/报告/有效样本量衡量整页IPS的权重集中程度｜初稿.md",
+    "04_Outputs/报告/KV缓存复用语义ID解码的前缀计算｜初稿.md",
+    "04_Outputs/报告/自归一化IPS用权重总和估计生成式列表收益｜初稿.md",
+    "04_Outputs/报告/整页IPS用联合展示概率评估生成式列表｜初稿.md",
     "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
     "归档/onetrans_gsr.md",
     "02_Knowledge/模型与案例/onetrans_gsr.md",
@@ -227,18 +238,6 @@
     "归档/NAR4Rec：并行位置匹配与负反馈训练加速列表生成.md",
     "归档/GRPO用组内相对奖励优化生成式推荐策略｜初稿 1.md",
     "04_Outputs/文章/2026-11-12｜算法面试复盘：AUC、优化器与多目标梯度隔离｜初稿.md",
-    "04_Outputs/报告/采样Softmax通过logQ校正训练候选分布.md",
-    "04_Outputs/报告/约束BeamSearch用前缀树生成合法商品并保留搜索分数口径｜初稿.md",
-    "04_Outputs/报告/推荐AB实验按随机化单位估计CTR的不确定性｜初稿.md",
-    "04_Outputs/报告/全局时间切分让生成式推荐按请求时点做离线评估｜初稿.md",
-    "04_Outputs/报告/TIGER用残差量化语义ID实现生成式召回.md",
-    "04_Outputs/报告/SASRec用因果自注意力聚合行为并预测下一商品｜初稿.md",
-    "04_Outputs/报告/Recall与NDCG必须结合候选范围评估生成式推荐｜初稿.md",
-    "04_Outputs/报告/MMR用已选商品抑制推荐列表冗余.md",
-    "04_Outputs/报告/IPS用实际展示概率校正推荐日志｜初稿.md",
-    "04_Outputs/报告/GRPO用组内相对奖励优化生成式推荐策略.md",
-    "04_Outputs/报告/DR用日志残差修正推荐收益预测｜初稿.md",
-    "04_Outputs/报告/DPO通过参考模型概率比直接学习推荐偏好.md",
     "01_Sources/论文报告/2018UCSD_SASRec.pdf",
     "99_Attachments/图片/NAR4Rec：并行位置匹配与效用负反馈实现低延迟生成式重排｜模型结构图.png",
     "99_Attachments/图片/DHEN通过异构交互的分层集成扩展点击率预测能力｜模型结构图.png",

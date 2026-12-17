@@ -18,7 +18,7 @@
       },
       "images": [],
       "contentDigest": "815b1925f3db319cfc8ef8cad8a91b3f8b512f630d8f82635cb105e93e666c2a",
-      "providerUserMessageId": "01a24f8d-3ae1-7720-89ce-06ee2d2cbb54",
+      "providerUserMessageId": "01a24f8d-2d38-73c3-9f46-e8b4e1f6d3fe",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b1669cd05ec87d0a94d6e72113455a6"
     },
     {
@@ -32,7 +32,7 @@
       "canonicalText": "首先我想再确认一下这个方案的整体流程是怎样的",
       "images": [],
       "contentDigest": "8bdec2832c99e0284452231bf67e7508703f27e97d4e54cb4e1f793490e6d720",
-      "providerUserMessageId": "01a24f8f-0fe2-74c3-88b1-be17b33da5bf",
+      "providerUserMessageId": "01a24f8f-0ea1-7510-b45c-960672203f84",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b166a7f4e9087d09d1bc01c59f4b2ab"
     },
     {
@@ -46,7 +46,7 @@
       "canonicalText": "先看在线，我理解并行生成多页，是类似beam search的方式吗",
       "images": [],
       "contentDigest": "7c43ae093300300b86269d75aa6b5e1c131e493a747f6a13f22971c4c84db4b8",
-      "providerUserMessageId": "01a24f98-3a28-70a0-b097-f90d76bd78d2",
+      "providerUserMessageId": "01a24f98-3909-7c43-baea-f00f62979309",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b166ca3335c87d0b16580c0a4eb2ad2"
     },
     {
@@ -60,7 +60,7 @@
       "canonicalText": "这里为什么不用beam search。论文中有提到吗",
       "images": [],
       "contentDigest": "712c995f89ecc5bb97cce78b34786a2d205d05b36af8ccc81daf263597fa0f1f",
-      "providerUserMessageId": "01a24f99-e0cc-7e22-8277-33a400d702ff",
+      "providerUserMessageId": "01a24f99-dfad-7740-aba5-1fa450b84eea",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b166d28300c87d0ae2d235e56b2c74a"
     },
     {
@@ -74,7 +74,7 @@
       "canonicalText": "现在再看离线怎么做的。我理解RM就是我们常见的G-E架构下的评估器？",
       "images": [],
       "contentDigest": "b3ea47dfe6669d8f40df34d29c11157827faec0ffb84330f89beb3ab60a9cf36",
-      "providerUserMessageId": "01a24fa0-b0ec-7bf1-af1b-2bbfd501cfdc",
+      "providerUserMessageId": "01a24fa0-afc7-7271-8623-9388e810fd99",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b166ed1975087d0854e6d2e2d9539ee"
     },
     {
@@ -88,7 +88,7 @@
       "canonicalText": "RM模型结构是怎样的，训练的时候，使用了哪些loss，详细说一下这些loss分别是怎么设计的。",
       "images": [],
       "contentDigest": "04e15d32e42ad629a014bc7522ecb548694387c5c2d70dcedf59b0d6b92bb785",
-      "providerUserMessageId": "01a24fa6-e272-7530-be31-e8599c5a4049",
+      "providerUserMessageId": "01a24fa6-e14e-7d41-a1fe-101d5d9abee3",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b167085028c87d0aa62e69d6c9743ac"
     },
     {
@@ -102,7 +102,7 @@
       "canonicalText": "能举例说明一下这三个loss分别怎么计算的吗，为什么要设计这三种Loss，直观上感觉三个loss比较类似，都是使用的曝光，点击和转化反馈。",
       "images": [],
       "contentDigest": "9a468fcd4ac7c40021f3b207f02c67b25e45b4c6449a4c1dc2d0663af4537d11",
-      "providerUserMessageId": "01a24ff9-3296-7f33-9339-0e95b79310f9",
+      "providerUserMessageId": "01a24ff9-30ef-75e1-ac5f-a17b4be4d71b",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b16858e311c87d0a5885284b5d931f1"
     },
     {
@@ -116,7 +116,7 @@
       "canonicalText": "第三部分的4.243怎么算出来的",
       "images": [],
       "contentDigest": "473385a6fbbd810073844963c4a3e4fd57cf01f663793de9b57703ea89c546ba",
-      "providerUserMessageId": "01a2505e-b9da-7fa0-85e0-cff315fd69dd",
+      "providerUserMessageId": "01a2505e-b81d-7823-b05a-8ebc99abc20d",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b169f71e99887d0a5e2f6e6d9de473f"
     },
     {
@@ -130,7 +130,7 @@
       "canonicalText": "第二部分逐物品Loss，如何理解这个“虽说此时四项 loss 的数值相同，梯度方向不同：A、B 的预测要往上推，C、D 的预测要往下推。”，四个loss，无论正负例都统一加起来了，怎么作用不同梯度方向",
       "images": [],
       "contentDigest": "4907cd723a73bddf00fbf2452f332ac08b74b30f3023c0e9a76764c8af33ce19",
-      "providerUserMessageId": "01a25062-1871-7770-824e-eeaf1c4df3f6",
+      "providerUserMessageId": "01a25062-174a-72d2-ac01-dc9f07f66fc3",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b16a04c296c87d09d5c76fe5eb06853"
     },
     {
@@ -144,7 +144,7 @@
       "canonicalText": "效率RM，有多头，模型的输出是多个值，还是多type多目标聚合后的一个值呢",
       "images": [],
       "contentDigest": "85129b9da787b37190e34a3295f107318405e91a920de2b016c376394eb07c03",
-      "providerUserMessageId": "01a25065-5ecf-79d0-8219-3b9edcf63ec0",
+      "providerUserMessageId": "01a25065-5dae-7952-bdc3-e825a3af507d",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b16a123f59887d0baa344f9d7501d3a"
     },
     {
@@ -158,7 +158,7 @@
       "canonicalText": "RM模型复用oneTrans，模型结构相比oneTrans有哪些改进吗？",
       "images": [],
       "contentDigest": "e40461704bc493b4249cb49e9049905e35fe2e4ab54b3eb286d49b47e046fc21",
-      "providerUserMessageId": "01a25068-8342-7b62-91b6-b004a2140dbf",
+      "providerUserMessageId": "01a25068-8227-7f63-945a-16d7f6575ef1",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b16a20edf4c87d096870f96d76eeb56"
     },
     {
@@ -172,7 +172,7 @@
       "canonicalText": "将上面讨论整理到笔记中",
       "images": [],
       "contentDigest": "a71576c44afb502fb4dce5da8ef9e425bf26ec27c452380370460415d30c06df",
-      "providerUserMessageId": "01a2506c-ca41-7c01-81d7-738730c2996c",
+      "providerUserMessageId": "01a2506c-c921-7dd1-9954-af1e5e88811b",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b16a3ff542487d0b1d3b859fc8cf4a9"
     },
     {
@@ -186,7 +186,7 @@
       "canonicalText": "同步到git",
       "images": [],
       "contentDigest": "acd7b729b9ce5cb5dc8080f6954543beced7efa75d15791abb487c9ffdaee7c8",
-      "providerUserMessageId": "01a25070-e384-7690-bb50-6a46814ea54f",
+      "providerUserMessageId": "01a25070-e245-7c33-9817-c415b7c43966",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b16a44309fc87d0ae0384ff6e9f7e6d"
     },
     {
@@ -200,8 +200,64 @@
       "canonicalText": "刚执行了git stash命令，取消一下",
       "images": [],
       "contentDigest": "88241c5ea7b60954c2d9324a792269efe7af6b3cbc211376b5c8b074c70f6014",
-      "providerUserMessageId": "01a25072-de8f-77a3-bfe2-38411614ac59",
+      "providerUserMessageId": "01a25072-dd6c-7841-9b65-23fe49490cab",
       "providerAssistantMessageId": "msg_080b1775a0876fe1016b16a4c1063487d09a122be95bc3b121"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796718254904-wnef2k9",
+      "userTurnOrdinal": 15,
+      "state": "accepted",
+      "localMessageId": "msg-1796718254897-32mvqj7",
+      "timestamp": 1796718254897,
+      "rawDisplayText": "GSR的oneTrans token组织方式是怎样的，有S tokens和NS tokens吗",
+      "canonicalText": "GSR的oneTrans token组织方式是怎样的，有S tokens和NS tokens吗",
+      "images": [],
+      "contentDigest": "4189d8450b5f3b55f8cd8a6089f6a99701e360f96e8ef8acd8624c5acbf7d7e5",
+      "providerUserMessageId": "01a254c0-db7e-7690-b981-1c414bc33a09",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b17beefad5087d0a20883a6a139c8b8"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796718739573-5on2pbo",
+      "userTurnOrdinal": 16,
+      "state": "accepted",
+      "localMessageId": "msg-1796718739567-0y84aph",
+      "timestamp": 1796718739567,
+      "rawDisplayText": "接下来再说一下RM之后的流程吧",
+      "canonicalText": "接下来再说一下RM之后的流程吧",
+      "images": [],
+      "contentDigest": "9792a2167eeb4fbefc7b9edf67484b7b3e6b8f63fc022cda0a49c7ecd6b8707c",
+      "providerUserMessageId": "01a254c8-40a5-7d93-83a8-449d9d730670",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b17c0bc6d3087d0a99413d9d2267c1d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796721031209-09ekdc7",
+      "userTurnOrdinal": 17,
+      "state": "accepted",
+      "localMessageId": "msg-1796721031202-atf9cm3",
+      "timestamp": 1796721031202,
+      "rawDisplayText": "再明确一下训练的过程，采多页，使用冻结的RM打分，计算每页的相对优势，这里更新decoder的时候是使用最终优势最大的一页去更新吗？（例子中的B）",
+      "canonicalText": "再明确一下训练的过程，采多页，使用冻结的RM打分，计算每页的相对优势，这里更新decoder的时候是使用最终优势最大的一页去更新吗？（例子中的B）",
+      "images": [],
+      "contentDigest": "4b9e4aabef922df4b74494481e7da42e96171ae584a1a0f81fea952952fba17a",
+      "providerUserMessageId": "01a254eb-3867-7581-8465-91a718a31a79",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b17c98e3acc87d092388520cf7a56ff"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1796787175291-gwvgkft",
+      "userTurnOrdinal": 18,
+      "state": "accepted",
+      "localMessageId": "msg-1796787175283-h6z7sam",
+      "timestamp": 1796787175283,
+      "rawDisplayText": "Min-Max 归一化具体怎么做的",
+      "canonicalText": "Min-Max 归一化具体怎么做的",
+      "images": [],
+      "contentDigest": "d2c50f55c1433f492220c55e280d9c612d3b7403ae7c8977fc8edc8da8609c96",
+      "providerUserMessageId": "01a258dc-7fbe-7790-b984-0f64bbb6b7d2",
+      "providerAssistantMessageId": "msg_080b1775a0876fe1016b18cbef9abc87d08448a7806315f8a2"
     }
   ]
 }

@@ -4,9 +4,9 @@
   "title": "打招呼",
   "titleGenerationStatus": "success",
   "createdAt": 1796630981547,
-  "lastActivityAt": 1796646082263,
+  "lastActivityAt": 1796787194818,
   "sessionId": "01a24f8d-2ca7-7181-9be3-8536284d840c",
-  "selectedModel": "gpt-6.2-sol",
+  "selectedModel": "gpt-6.3-astra",
   "providerState": {
     "threadId": "01a24f8d-2ca7-7181-9be3-8536284d840c",
     "nativeConversationContextEstablished": true,
@@ -16,13 +16,13 @@
   },
   "linkedContentPath": "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
   "usage": {
-    "inputTokens": 138108,
+    "inputTokens": 165305,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 137856,
+    "cacheReadInputTokens": 0,
     "contextWindow": 475000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 138108,
-    "percentage": 29,
+    "contextTokens": 165305,
+    "percentage": 35,
     "model": "gpt-6.2-sol"
   }
 }
