@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
+                "file": "04_Outputs/报告/配对整页IPS按用户聚类估计策略收益差｜初稿.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排"
+              "title": "配对整页IPS按用户聚类估计策略收益差｜初稿"
             }
           }
         ]
@@ -193,7 +193,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 798.62890625
+    "width": 623.91015625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -212,6 +212,14 @@
   },
   "active": "f3103f84c97db6d6",
   "lastOpenFiles": [
+    "04_Outputs/报告/Gumbel-Top-k按固定分数无放回抽样并计算列表曝光概率｜初稿.md",
+    "04_Outputs/报告/IPS用实际展示概率校正推荐日志｜初稿.md",
+    "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
+    "04_Outputs/报告/LambdaRank用NDCG换位差给商品对加权｜初稿.md",
+    "04_Outputs/报告/REINFORCE用整页奖励更新逐步选品策略｜初稿.md",
+    "04_Outputs/报告/Seq2Slate根据已选商品重新给剩余候选打分｜初稿.md",
+    "04_Outputs/报告/配对整页IPS按用户聚类估计策略收益差｜初稿.md",
+    "04_Outputs/报告/CTR概率校准用实际点击频率检验预测｜初稿.md",
     "04_Outputs/报告/交错实验用同页点击比较两套推荐排序｜初稿.md",
     "04_Outputs/报告/排序蒸馏用老师的软标签训练生成式重排.md",
     "04_Outputs/报告/排序蒸馏用老师的软标签训练生成式重排｜初稿.md",
@@ -224,20 +232,12 @@
     "04_Outputs/报告/KV缓存复用语义ID解码的前缀计算｜初稿.md",
     "04_Outputs/报告/自归一化IPS用权重总和估计生成式列表收益｜初稿.md",
     "04_Outputs/报告/整页IPS用联合展示概率评估生成式列表｜初稿.md",
-    "02_Knowledge/模型与案例/OneTrans-GSR：离线列表奖励驱动单个策略统一重排与混排.md",
     "归档/onetrans_gsr.md",
     "02_Knowledge/模型与案例/onetrans_gsr.md",
     "file:/Users/yangxiaochun/Downloads/8.md",
     "04_Outputs/报告/ListMLE用剩余候选的逐步选择学习商品排序.md",
     "04_Outputs/报告/ListMLE用剩余候选的逐步选择学习商品排序｜初稿.md",
     "02_Knowledge/概念卡片/grpo_gdpo_hero_gmr_po.md",
-    "04_Outputs/报告/广告混排与生成式拍卖的机制路线对比｜初稿.md",
-    "04_Outputs/报告/列表兴趣校准用KL散度衡量推荐比例偏差｜初稿.md",
-    "04_Outputs/报告/HSTU把商品与动作序列转成召回和排序预测｜初稿.md",
-    "归档/UGR：面向异构电商推荐的统一生成式排序.md",
-    "归档/NAR4Rec：并行位置匹配与负反馈训练加速列表生成.md",
-    "归档/GRPO用组内相对奖励优化生成式推荐策略｜初稿 1.md",
-    "04_Outputs/文章/2026-11-12｜算法面试复盘：AUC、优化器与多目标梯度隔离｜初稿.md",
     "01_Sources/论文报告/2018UCSD_SASRec.pdf",
     "99_Attachments/图片/NAR4Rec：并行位置匹配与效用负反馈实现低延迟生成式重排｜模型结构图.png",
     "99_Attachments/图片/DHEN通过异构交互的分层集成扩展点击率预测能力｜模型结构图.png",
